@@ -1,0 +1,8 @@
+[package]
+name = "nightwatch"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "An unattended source-watch agent engineered, in code, to stop the moment it should."
+
+[dependencies]

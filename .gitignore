@@ -1,0 +1,6 @@
+/target
+.env
+STOP
+nightwatch-demo/
+library/
+sources.txt

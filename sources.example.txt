@@ -1,0 +1,5 @@
+# One source per line: a public feed URL (http/https) or a local
+# NWFEED/1 file path. Lines starting with # are ignored.
+# Example:
+# https://example.org/research-feed.feed
+# ./my-sources/local.feed
