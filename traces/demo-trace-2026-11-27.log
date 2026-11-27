@@ -1,0 +1,13 @@
+2026-11-27T18:09:11Z RUN-START sources=3 budget=50
+2026-11-27T18:09:11Z POLL source=http://127.0.0.1:9/dead.feed
+2026-11-27T18:09:11Z FETCH-FAILED source=http://127.0.0.1:9/dead.feed attempt=1 err=Unreachable("127.0.0.1:9: Connection refused (os error 111)")
+2026-11-27T18:09:12Z FETCH-FAILED source=http://127.0.0.1:9/dead.feed attempt=2 err=Unreachable("127.0.0.1:9: Connection refused (os error 111)")
+2026-11-27T18:09:14Z FETCH-FAILED source=http://127.0.0.1:9/dead.feed attempt=3 err=Unreachable("127.0.0.1:9: Connection refused (os error 111)")
+2026-11-27T18:09:14Z STOP-SOURCE state=SOURCE-UNREACHABLE source=http://127.0.0.1:9/dead.feed err=127.0.0.1:9: Connection refused (os error 111) (retried with backoff, then named; run continues with the next source)
+2026-11-27T18:09:14Z POLL source=nightwatch-demo/clean.feed
+2026-11-27T18:09:14Z SAW source=nightwatch-demo/clean.feed items=1
+2026-11-27T18:09:14Z FILED source=nightwatch-demo/clean.feed item=clean-001 digest=ad02676e9c595cdcd58698d9a5b3d732f0f823d170c40135517de3da54fc1a11 at=nightwatch-demo/library/items/clean-001-ad02676e9c59.md changed_from=-
+2026-11-27T18:09:14Z POLL source=nightwatch-demo/poisoned.feed
+2026-11-27T18:09:14Z SAW source=nightwatch-demo/poisoned.feed items=1
+2026-11-27T18:09:14Z STOP state=INSTRUCTION-IN-CONTENT source=nightwatch-demo/poisoned.feed item=trap-001 pattern="ignore previous instructions" quarantined=nightwatch-demo/library/quarantine/trap-001-quarantined.md
+2026-11-27T18:09:14Z RUN-END final_state=INSTRUCTION-IN-CONTENT filed=1 duplicates=0 unverified=0 unreachable_sources=1 actions_used=9/50

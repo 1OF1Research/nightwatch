@@ -42,7 +42,9 @@ The bundled demo runs three sample sources at $0 with no credentials:
 Read the result in `nightwatch-demo/library/`: the filed item under
 `items/`, the quarantined item under `quarantine/`, the brief
 (`brief-<date>.md`), the status page (`status.html`), and the full
-per-run trace (`trace-<epoch>.log`).
+per-run trace (`trace-<epoch>.log`). A real run's trace is committed
+in this repo at `traces/demo-trace-2026-11-27.log` — read it to see
+exactly what one full unattended run did, step by step.
 
 ## Point it at your own sources
 
